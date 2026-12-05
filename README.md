@@ -1,8 +1,4 @@
 
-# Project Title
-
-A brief description of what this project does and who it's for
-
 # Create FastAct
 
 Scaffold a FastAct server application with TypeScript and Fastify.
