@@ -1,0 +1,47 @@
+{
+  "name": "create-fastact",
+  "version": "0.1.1",
+  "description": "Scaffold a new FastAct project",
+  "license": "MIT",
+  "author": "Igor Bezlepkin",
+  "homepage": "https://fastact.dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fastactjs/create-fastact.git"
+  },
+  "type": "module",
+  "bin": {
+    "create-fastact": "./bin/"
+  },
+  "scripts": {
+    "build": "bun build ./src/main.ts --outfile=./bin --target=node --format=esm --banner='#!/usr/bin/env node'",
+    "bin": "./bin",
+    "format": "prettier src --check",
+    "format:fix": "prettier src --write"
+  },
+  "files": [
+    "bin",
+    "templates"
+  ],
+  "keywords": [
+    "fastact",
+    "cli",
+    "template",
+    "typescript"
+  ],
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "dependencies": {
+    "@clack/prompts": "^1.9.0",
+    "picocolors": "^1.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "prettier": "^3.10.2",
+    "typescript": "^7.0.2"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
