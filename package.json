@@ -11,11 +11,11 @@
   },
   "type": "module",
   "bin": {
-    "create-fastact": "./bin/"
+    "create-fastact": "./bin/index.js"
   },
   "scripts": {
-    "build": "bun build ./src/main.ts --outfile=./bin --target=node --format=esm --banner='#!/usr/bin/env node'",
-    "bin": "./bin",
+    "build": "bun build ./src/index.ts --outfile=./bin/index.js --target=node --format=esm --banner='#!/usr/bin/env node'",
+    "bin": "node ./bin/index.js",
     "format": "prettier src --check",
     "format:fix": "prettier src --write"
   },
